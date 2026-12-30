@@ -1,0 +1,29 @@
+# Build output
+build/
+obj/
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.obj
+*.o
+
+# Native dependency build tree (JoltC + fetched JoltPhysics)
+third_party/joltc/build/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Tooling output
+tools/abi_check/
+tools/docgen.json
+tools/docgen.err
+tools/gen-report.txt
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
